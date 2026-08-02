@@ -2,7 +2,7 @@
 <package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://www.impressioneditions.com/ebooks/johanna/heidi</dc:identifier>
-		<dc:date>2026-08-02T12:13:19Z</dc:date>
+		<dc:date>2026-08-02T12:55:37Z</dc:date>
 		<meta property="dcterms:modified">1900-01-01T00:00:00Z</meta>
 		<dc:rights>The source text and artwork in this ebook are believed to be in the public domain. This ebook edition is released under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See the Copyright &amp; Permissions page at the end of this ebook for details.</dc:rights>
 		<dc:publisher id="publisher">Impression Editions</dc:publisher>
@@ -39,17 +39,15 @@
 		<meta property="se:subject">Children’s</meta>
 		<meta property="se:subject">Fiction</meta>
 		<dc:description id="description">Heidi is a work of children’s fiction by Swiss author Johanna Spyri.</dc:description>
-		<meta id="long-description" property="se:long-description" refines="#description">
-			Heidi is a work of children’s fiction by Swiss author Johanna Spyri.
-		</meta>
+		<meta id="long-description" property="se:long-description" refines="#description">Heidi is a work of children’s fiction by Swiss author &lt;a href="https://standardebooks.org/contributors/johanna-spyri"&gt;Johanna Spyri&lt;/a&gt;.</meta>
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/46409</dc:source>
 		<meta property="se:production-notes"/>
-		<meta property="se:word-count">63981</meta>
+		<meta property="se:word-count">63982</meta>
 		<meta property="se:reading-ease.flesch">75.03</meta>
 		<meta property="se:url.encyclopedia.wikipedia">https://en.wikipedia.org/wiki/Johanna_Spyri</meta>
 		<meta property="se:url.vcs.github">VCS_URL</meta>
-		<dc:creator id="author">Spyri, Johanna</dc:creator>
+		<dc:creator id="author">Johanna Spyri</dc:creator>
 		<meta property="file-as" refines="#author"/>
 		<meta property="se:name.person.full-name" refines="#author">Spyri, Johanna</meta>
 		<meta property="se:url.encyclopedia.wikipedia" refines="#author"/>
