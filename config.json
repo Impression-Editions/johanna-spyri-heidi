@@ -161,5 +161,10 @@
     }
   ],
   "translator": null,
-  "book_type": "novel"
+  "book_type": "novel",
+  "cover_credit": {
+    "artist": "Unknown",
+    "source": "Project Gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/46409"
+  }
 }

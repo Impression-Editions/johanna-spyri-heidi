@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1400 2100">
+	<title></title>
+	<style type="text/css">
+		text{
+			font-family: "Sorts Mill Goudy", georgia, "Times New Roman", serif;
+			text-anchor: middle;
+		}
+		.title{
+			fill: #FFFFFF;
+			font-size: 110px;
+			font-weight: bold;
+			letter-spacing: 4px;
+		}
+		.author{
+			fill: #FFD700;
+			font-size: 56px;
+			font-style: italic;
+			letter-spacing: 6px;
+		}
+	</style>
+	<rect fill="#333" height="2100" width="1400" x="0" y="0"/>
+	<text class="title" x="700" y="1000">Heidi</text>
+	<text class="author" x="700" y="1150">Spyri, Johanna</text>
+</svg>
