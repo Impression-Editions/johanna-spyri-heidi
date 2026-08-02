@@ -42,28 +42,19 @@
 		<meta id="long-description" property="se:long-description" refines="#description">Heidi is a work of children’s fiction by Swiss author &lt;a href="https://standardebooks.org/contributors/johanna-spyri"&gt;Johanna Spyri&lt;/a&gt;.</meta>
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/46409</dc:source>
-		<meta property="se:production-notes"/>
-		<meta property="se:word-count">63982</meta>
+				<meta property="se:word-count">63982</meta>
 		<meta property="se:reading-ease.flesch">75.03</meta>
 		<meta property="se:url.encyclopedia.wikipedia">https://en.wikipedia.org/wiki/Johanna_Spyri</meta>
 		<meta property="se:url.vcs.github">VCS_URL</meta>
 		<dc:creator id="author">Johanna Spyri</dc:creator>
 		<meta property="file-as" refines="#author"/>
 		<meta property="se:name.person.full-name" refines="#author">Spyri, Johanna</meta>
-		<meta property="se:url.encyclopedia.wikipedia" refines="#author"/>
-		<meta property="se:url.authority.nacoaf" refines="#author"/>
-		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
+						<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
 		<dc:contributor id="translator">_NAME</dc:contributor>
-		<meta property="file-as" refines="#translator"/>
-		<meta property="se:url.encyclopedia.wikipedia" refines="#translator">_WIKI_URL</meta>
+				<meta property="se:url.encyclopedia.wikipedia" refines="#translator">_WIKI_URL</meta>
 		<meta property="se:url.authority.nacoaf" refines="#translator">_NACOAF_URI</meta>
 		<meta property="display-seq" refines="#translator">1</meta>
 		<meta property="role" refines="#translator" scheme="marc:relators">trl</meta>
-		<dc:contributor id="artist"/>
-		<meta property="file-as" refines="#artist"/>
-		<meta property="se:url.encyclopedia.wikipedia" refines="#artist"/>
-		<meta property="se:url.authority.nacoaf" refines="#artist"/>
-		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
 		<dc:contributor id="transcriber-1">TRANSCRIBER_1_NAME</dc:contributor>
 		<meta property="file-as" refines="#transcriber-1">TRANSCRIBER_1_SORT</meta>
 		<meta property="se:url.homepage" refines="#transcriber-1">TRANSCRIBER_1_URL</meta>
@@ -78,17 +69,7 @@
 		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
 		<dc:contributor id="translator-1">_NAME</dc:contributor>
 		<meta property="role" refines="#translator-1" scheme="marc:relators">trl</meta>
-		<meta property="file-as" refines="#translator-1">_NAME</meta>
-		<dc:contributor id="producer-1"/>
-		<meta property="file-as" refines="#producer-1"/>
-		<meta property="se:url.homepage" refines="#producer-1"/>
-		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
-		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
-		<meta property="role" refines="#producer-1" scheme="marc:relators">cov</meta>
-		<meta property="role" refines="#producer-1" scheme="marc:relators">mrk</meta>
-		<meta property="role" refines="#producer-1" scheme="marc:relators">pfr</meta>
-		<meta property="role" refines="#producer-1" scheme="marc:relators">tyg</meta>
-		<meta property="marc:relators" refines="#introduction.xhtml">aui</meta>
+		<meta property="file-as" refines="#translator-1">_NAME</meta><meta property="marc:relators" refines="#introduction.xhtml">aui</meta>
 	</metadata>
 	<manifest>
 		<item href="css/compatibility-white-label.css" id="compatibility-white-label.css" media-type="text/css"/>
@@ -184,7 +165,6 @@
 		<itemref idref="imprint.xhtml"/>
 		<itemref idref="introduction.xhtml"/>
 		<itemref idref="halftitle.xhtml"/>
-		<itemref idref="loi.xhtml"/>
 		<itemref idref="chapter-ii.xhtml"/>
 		<itemref idref="chapter-iii.xhtml"/>
 		<itemref idref="chapter-iv.xhtml"/>
@@ -207,8 +187,7 @@
 		<itemref idref="chapter-xxii.xhtml"/>
 		<itemref idref="chapter-xxiii.xhtml"/>
 		<itemref idref="appendix-2.xhtml"/>
-		<itemref idref="permissions.xhtml"/>
-		<itemref idref="uncopyright.xhtml"/>
 		<itemref idref="about-the-author.xhtml"/>
-	</spine>
+		<itemref idref="permissions.xhtml"/>
+</spine>
 </package>
