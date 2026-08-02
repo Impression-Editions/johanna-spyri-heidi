@@ -12,7 +12,8 @@
     }
   },
   "cover": {
-    "credit": null
+    "credit": null,
+    "override": "cover-override/cover.jpg"
   },
   "placements": []
 }
