@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ncx xmlns="http://www.daisy.org/z3998/2005/ncx/" version="2005-1" xml:lang="en-US">
+	<head>
+		<meta name="dtb:uid" content="https://www.impressioneditions.com/ebooks/johanna/heidi"/>
+	</head>
+	<docTitle>
+		<text>Table of Contents</text>
+	</docTitle>
+	<navMap>
+	<navPoint id="navPoint-1" playOrder="1">
+		<navLabel>
+			<text>Heidi</text>
+		</navLabel>
+		<content src="text/titlepage.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-2" playOrder="2">
+		<navLabel>
+			<text>Imprint</text>
+		</navLabel>
+		<content src="text/imprint.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-3" playOrder="3">
+		<navLabel>
+			<text>Introduction</text>
+		</navLabel>
+		<content src="text/introduction.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-4" playOrder="4">
+		<navLabel>
+			<text>Heidi</text>
+		</navLabel>
+		<content src="text/halftitle.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-5" playOrder="5">
+		<navLabel>
+			<text>Chapter II a New Home with Grandfather</text>
+		</navLabel>
+		<content src="text/chapter-ii.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-6" playOrder="6">
+		<navLabel>
+			<text>Chapter III Little Bear and Little Swan</text>
+		</navLabel>
+		<content src="text/chapter-iii.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-7" playOrder="7">
+		<navLabel>
+			<text>Chapter IV Shooting Down the Mountain Side</text>
+		</navLabel>
+		<content src="text/chapter-iv.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-8" playOrder="8">
+		<navLabel>
+			<text>Chapter V a Railroad Journey</text>
+		</navLabel>
+		<content src="text/chapter-v.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-9" playOrder="9">
+		<navLabel>
+			<text>Chapter VI Clara, the Patient Little Invalid</text>
+		</navLabel>
+		<content src="text/chapter-vi.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-10" playOrder="10">
+		<navLabel>
+			<text>Chapter VII the Unfriendly Housekeeper</text>
+		</navLabel>
+		<content src="text/chapter-vii.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-11" playOrder="11">
+		<navLabel>
+			<text>Chapter VIII Surprises for the Children</text>
+		</navLabel>
+		<content src="text/chapter-viii.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-12" playOrder="12">
+		<navLabel>
+			<text>Chapter IX Mr. Sesemann Takes Heidi’s Part</text>
+		</navLabel>
+		<content src="text/chapter-ix.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-13" playOrder="13">
+		<navLabel>
+			<text>Chapter X Clara’s Lovable Grandmother</text>
+		</navLabel>
+		<content src="text/chapter-x.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-14" playOrder="14">
+		<navLabel>
+			<text>Chapter XI Home-Sickness</text>
+		</navLabel>
+		<content src="text/chapter-xi.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-15" playOrder="15">
+		<navLabel>
+			<text>Chapter XII “My House Is Haunted”</text>
+		</navLabel>
+		<content src="text/chapter-xii.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-16" playOrder="16">
+		<navLabel>
+			<text>Chapter XIII at Home Again on the Mountain</text>
+		</navLabel>
+		<content src="text/chapter-xiii.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-17" playOrder="17">
+		<navLabel>
+			<text>Chapter XIV the Coat with the Silver Buttons</text>
+		</navLabel>
+		<content src="text/chapter-xiv.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-18" playOrder="18">
+		<navLabel>
+			<text>Chapter XV a Great Disappointment</text>
+		</navLabel>
+		<content src="text/chapter-xv.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-19" playOrder="19">
+		<navLabel>
+			<text>Chapter XVI the Doctor Comes with Presents</text>
+		</navLabel>
+		<content src="text/chapter-xvi.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-20" playOrder="20">
+		<navLabel>
+			<text>Chapter XVII Excursions Over the Mountains</text>
+		</navLabel>
+		<content src="text/chapter-xvii.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-21" playOrder="21">
+		<navLabel>
+			<text>Chapter XIX Heidi Teaches Obstinate Peter</text>
+		</navLabel>
+		<content src="text/chapter-xix.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-22" playOrder="22">
+		<navLabel>
+			<text>Chapter XX a Strange Looking Procession</text>
+		</navLabel>
+		<content src="text/chapter-xx.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-23" playOrder="23">
+		<navLabel>
+			<text>Chapter XXI Happy Days for the Little Visitor</text>
+		</navLabel>
+		<content src="text/chapter-xxi.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-24" playOrder="24">
+		<navLabel>
+			<text>Chapter XXII Wicked Peter and the Unlucky Chair</text>
+		</navLabel>
+		<content src="text/chapter-xxii.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-25" playOrder="25">
+		<navLabel>
+			<text>Chapter XXIII Good-Bye to the Beautiful Mountain</text>
+		</navLabel>
+		<content src="text/chapter-xxiii.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-26" playOrder="26">
+		<navLabel>
+			<text>Transcriber’s Note:</text>
+		</navLabel>
+		<content src="text/appendix-2.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-27" playOrder="27">
+		<navLabel>
+			<text>About the Author</text>
+		</navLabel>
+		<content src="text/about-the-author.xhtml"/>
+	</navPoint>
+	<navPoint id="navPoint-28" playOrder="28">
+		<navLabel>
+			<text>Copyright &amp; Permissions</text>
+		</navLabel>
+		<content src="text/permissions.xhtml"/>
+	</navPoint>
+	</navMap>
+</ncx>
