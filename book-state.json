@@ -1,0 +1,133 @@
+{
+  "classifications": {
+    "introduction": {
+      "heading": "INTRODUCTION",
+      "type": "introduction"
+    },
+    "illustrations": {
+      "heading": "ILLUSTRATIONS",
+      "type": "loi"
+    },
+    "chapter ii a new home with grandfather": {
+      "heading": "CHAPTER II\nA NEW HOME WITH GRANDFATHER",
+      "type": "chapter"
+    },
+    "chapter iii little bear and little swan": {
+      "heading": "CHAPTER III\nLITTLE BEAR AND LITTLE SWAN",
+      "type": "chapter"
+    },
+    "chapter iv shooting down the mountain side": {
+      "heading": "CHAPTER IV\nSHOOTING DOWN THE MOUNTAIN SIDE",
+      "type": "chapter"
+    },
+    "chapter v a railroad journey": {
+      "heading": "CHAPTER V\nA RAILROAD JOURNEY",
+      "type": "chapter"
+    },
+    "chapter vi clara, the patient little invalid": {
+      "heading": "CHAPTER VI\nCLARA, THE PATIENT LITTLE INVALID",
+      "type": "chapter"
+    },
+    "chapter vii the unfriendly housekeeper": {
+      "heading": "CHAPTER VII\nTHE UNFRIENDLY HOUSEKEEPER",
+      "type": "chapter"
+    },
+    "chapter viii surprises for the children": {
+      "heading": "CHAPTER VIII\nSURPRISES FOR THE CHILDREN",
+      "type": "chapter"
+    },
+    "chapter ix mr. sesemann takes heidi's part": {
+      "heading": "CHAPTER IX\nMR. SESEMANN TAKES HEIDI'S PART",
+      "type": "chapter"
+    },
+    "chapter x clara's lovable grandmother": {
+      "heading": "CHAPTER X\nCLARA'S LOVABLE GRANDMOTHER",
+      "type": "chapter"
+    },
+    "chapter xi home-sickness": {
+      "heading": "CHAPTER XI\nHOME-SICKNESS",
+      "type": "chapter"
+    },
+    "chapter xii \"my house is haunted\"": {
+      "heading": "CHAPTER XII\n\"MY HOUSE IS HAUNTED\"",
+      "type": "chapter"
+    },
+    "chapter xiii at home again on the mountain": {
+      "heading": "CHAPTER XIII\nAT HOME AGAIN ON THE MOUNTAIN",
+      "type": "chapter"
+    },
+    "chapter xiv the coat with the silver buttons": {
+      "heading": "CHAPTER XIV\nTHE COAT WITH THE SILVER BUTTONS",
+      "type": "chapter"
+    },
+    "chapter xv a great disappointment": {
+      "heading": "CHAPTER XV\nA GREAT DISAPPOINTMENT",
+      "type": "chapter"
+    },
+    "chapter xvi the doctor comes with presents": {
+      "heading": "CHAPTER XVI\nTHE DOCTOR COMES WITH PRESENTS",
+      "type": "chapter"
+    },
+    "chapter xvii excursions over the mountains": {
+      "heading": "CHAPTER XVII\nEXCURSIONS OVER THE MOUNTAINS",
+      "type": "chapter"
+    },
+    "chapter xix heidi teaches obstinate peter": {
+      "heading": "CHAPTER XIX\nHEIDI TEACHES OBSTINATE PETER",
+      "type": "chapter"
+    },
+    "chapter xx a strange looking procession": {
+      "heading": "CHAPTER XX\nA STRANGE LOOKING PROCESSION",
+      "type": "chapter"
+    },
+    "chapter xxi happy days for the little visitor": {
+      "heading": "CHAPTER XXI\nHAPPY DAYS FOR THE LITTLE VISITOR",
+      "type": "chapter"
+    },
+    "chapter xxii wicked peter and the unlucky chair": {
+      "heading": "CHAPTER XXII\nWICKED PETER AND THE UNLUCKY CHAIR",
+      "type": "chapter"
+    },
+    "chapter xxiii good-bye to the beautiful mountain": {
+      "heading": "CHAPTER XXIII\nGOOD-BYE TO THE BEAUTIFUL MOUNTAIN",
+      "type": "chapter"
+    },
+    "transcriber's note:": {
+      "heading": "TRANSCRIBER'S NOTE:",
+      "type": "appendix"
+    }
+  },
+  "spine_order": [
+    "introduction.xhtml",
+    "halftitle.xhtml",
+    "chapter-ii.xhtml",
+    "chapter-iii.xhtml",
+    "chapter-iv.xhtml",
+    "chapter-v.xhtml",
+    "chapter-vi.xhtml",
+    "chapter-vii.xhtml",
+    "chapter-viii.xhtml",
+    "chapter-ix.xhtml",
+    "chapter-x.xhtml",
+    "chapter-xi.xhtml",
+    "chapter-xii.xhtml",
+    "chapter-xiii.xhtml",
+    "chapter-xiv.xhtml",
+    "chapter-xv.xhtml",
+    "chapter-xvi.xhtml",
+    "chapter-xvii.xhtml",
+    "chapter-xix.xhtml",
+    "chapter-xx.xhtml",
+    "chapter-xxi.xhtml",
+    "chapter-xxii.xhtml",
+    "chapter-xxiii.xhtml",
+    "appendix-2.xhtml"
+  ],
+  "bios": {
+    "johanna spyri": {
+      "bio": "Johanna Spyri (1827–1901) was a celebrated Swiss author whose evocative storytelling captured the hearts of readers across generations. Born in the rural village of Hirzel, she drew deep inspiration from the landscapes of her youth, particularly the majestic mountains near Chur in Graubünden, which would later serve as the vivid backdrop for her most enduring literary contributions.\n\nBest known for her masterpiece Heidi, Spyri established herself as a preeminent voice in children’s literature. Her work is celebrated for its profound emotional resonance and its ability to transport readers to the serene, rugged beauty of the Swiss Alps. Through her prolific career, she crafted a legacy that continues to define the genre, cementing her status as one of Switzerland’s most beloved and influential writers.",
+      "wiki": "Johanna Spyri",
+      "portrait_filename": "author-portrait.jpg"
+    }
+  }
+}

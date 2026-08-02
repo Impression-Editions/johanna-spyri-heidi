@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0" unique-identifier="uid" version="3.0" xml:lang="en-US">
+	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+		<dc:identifier id="uid">https://www.impressioneditions.com/ebooks/johanna/heidi</dc:identifier>
+		<dc:date>2026-08-02T00:27:05Z</dc:date>
+		<meta property="dcterms:modified">1900-01-01T00:00:00Z</meta>
+		<dc:rights>The source text and artwork in this ebook are believed to be in the public domain. This ebook edition is released under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See the Copyright &amp; Permissions page at the end of this ebook for details.</dc:rights>
+		<dc:publisher id="publisher">Impression Editions</dc:publisher>
+		<meta property="file-as" refines="#publisher">Impression Editions</meta>
+		<meta property="se:url.homepage" refines="#publisher">https://www.impressioneditions.com/</meta>
+		<meta property="role" refines="#publisher" scheme="marc:relators">bkd</meta>
+		<meta property="role" refines="#publisher" scheme="marc:relators">mdc</meta>
+		<meta property="role" refines="#publisher" scheme="marc:relators">pbl</meta>
+		<dc:contributor id="type-designer">The League of Moveable Type</dc:contributor>
+		<meta property="file-as" refines="#type-designer">League of Moveable Type, The</meta>
+		<meta property="se:url.homepage" refines="#type-designer">https://www.theleagueofmoveabletype.com/</meta>
+		<meta property="role" refines="#type-designer" scheme="marc:relators">tyd</meta>
+		<meta id="conformance-statement" property="dcterms:conformsTo">EPUB Accessibility 1.1 - WCAG 2.2 Level AA</meta>
+		<meta property="a11y:certifiedBy" refines="#conformance-statement">Impression Editions</meta>
+		<meta property="schema:accessMode">textual</meta>
+		<meta property="schema:accessMode">visual</meta>
+		<meta property="schema:accessModeSufficient">textual</meta>
+		<meta property="schema:accessibilityFeature">alternativeText</meta>
+		<meta property="schema:accessibilityFeature">displayTransformability</meta>
+		<meta property="schema:accessibilityFeature">readingOrder</meta>
+		<meta property="schema:accessibilityFeature">structuralNavigation</meta>
+		<meta property="schema:accessibilityFeature">tableOfContents</meta>
+		<meta property="schema:accessibilityFeature">unlocked</meta>
+		<meta property="schema:accessibilityHazard">none</meta>
+		<meta property="schema:accessibilitySummary">This publication conforms to WCAG 2.2 Level AA.</meta>
+		<dc:title id="title">Heidi</dc:title>
+		<meta property="file-as" refines="#title">Heidi_SORT</meta>
+		<dc:subject id="subject-1">Orphans -- Fiction</dc:subject>
+		<dc:subject id="subject-2">Grandfathers -- Fiction</dc:subject>
+		<meta property="authority" refines="#subject-1">LCSH</meta>
+		<meta property="term" refines="#subject-1">Unknown</meta>
+		<meta property="authority" refines="#subject-2">LCSH</meta>
+		<meta property="term" refines="#subject-2">Unknown</meta>
+		<meta property="se:subject">Children’s</meta>
+		<meta property="se:subject">Fiction</meta>
+		<dc:description id="description">Heidi is a work of children’s fiction by Swiss author Johanna Spyri.</dc:description>
+		<meta id="long-description" property="se:long-description" refines="#description">
+			Heidi is a work of children’s fiction by Swiss author Johanna Spyri.
+		</meta>
+		<dc:language>en-US</dc:language>
+		<dc:source>https://www.gutenberg.org/ebooks/46409</dc:source>
+		<meta property="se:production-notes"/>
+		<meta property="se:word-count">63981</meta>
+		<meta property="se:reading-ease.flesch">75.03</meta>
+		<meta property="se:url.encyclopedia.wikipedia">https://en.wikipedia.org/wiki/Johanna_Spyri</meta>
+		<meta property="se:url.vcs.github">VCS_URL</meta>
+		<dc:creator id="author">Spyri, Johanna</dc:creator>
+		<meta property="file-as" refines="#author"/>
+		<meta property="se:name.person.full-name" refines="#author">Spyri, Johanna</meta>
+		<meta property="se:url.encyclopedia.wikipedia" refines="#author"/>
+		<meta property="se:url.authority.nacoaf" refines="#author"/>
+		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
+		<dc:contributor id="translator">_NAME</dc:contributor>
+		<meta property="file-as" refines="#translator"/>
+		<meta property="se:url.encyclopedia.wikipedia" refines="#translator">_WIKI_URL</meta>
+		<meta property="se:url.authority.nacoaf" refines="#translator">_NACOAF_URI</meta>
+		<meta property="display-seq" refines="#translator">1</meta>
+		<meta property="role" refines="#translator" scheme="marc:relators">trl</meta>
+		<dc:contributor id="artist"/>
+		<meta property="file-as" refines="#artist"/>
+		<meta property="se:url.encyclopedia.wikipedia" refines="#artist"/>
+		<meta property="se:url.authority.nacoaf" refines="#artist"/>
+		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
+		<dc:contributor id="transcriber-1">TRANSCRIBER_1_NAME</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">TRANSCRIBER_1_SORT</meta>
+		<meta property="se:url.homepage" refines="#transcriber-1">TRANSCRIBER_1_URL</meta>
+		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
+		<dc:contributor id="transcriber-2">TRANSCRIBER_2_NAME</dc:contributor>
+		<meta property="file-as" refines="#transcriber-2">TRANSCRIBER_2_SORT</meta>
+		<meta property="se:url.homepage" refines="#transcriber-2">TRANSCRIBER_2_URL</meta>
+		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
+		<dc:contributor id="transcriber-3">Distributed Proofreaders</dc:contributor>
+		<meta property="file-as" refines="#transcriber-3">Distributed Proofreaders</meta>
+		<meta property="se:url.homepage" refines="#transcriber-3">https://www.pgdp.net/</meta>
+		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
+		<dc:contributor id="translator-1">_NAME</dc:contributor>
+		<meta property="role" refines="#translator-1" scheme="marc:relators">trl</meta>
+		<meta property="file-as" refines="#translator-1">_NAME</meta>
+		<dc:contributor id="producer-1"/>
+		<meta property="file-as" refines="#producer-1"/>
+		<meta property="se:url.homepage" refines="#producer-1"/>
+		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
+		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
+		<meta property="role" refines="#producer-1" scheme="marc:relators">cov</meta>
+		<meta property="role" refines="#producer-1" scheme="marc:relators">mrk</meta>
+		<meta property="role" refines="#producer-1" scheme="marc:relators">pfr</meta>
+		<meta property="role" refines="#producer-1" scheme="marc:relators">tyg</meta>
+		<meta property="marc:relators" refines="#introduction.xhtml">aui</meta>
+	</metadata>
+	<manifest>
+		<item href="css/compatibility-white-label.css" id="compatibility-white-label.css" media-type="text/css"/>
+		<item href="css/compatibility.css" id="compatibility.css" media-type="text/css"/>
+		<item href="css/core.css" id="core.css" media-type="text/css"/>
+		<item href="css/dedication.css" id="dedication.css" media-type="text/css"/>
+		<item href="css/dramatis-personae.css" id="dramatis-personae.css" media-type="text/css"/>
+		<item href="css/epigraph.css" id="epigraph.css" media-type="text/css"/>
+		<item href="css/full-page-figure-compatibility.css" id="full-page-figure-compatibility.css" media-type="text/css"/>
+		<item href="css/glossary.css" id="glossary.css" media-type="text/css"/>
+		<item href="css/kindle.css" id="kindle.css" media-type="text/css"/>
+		<item href="css/kobo.css" id="kobo.css" media-type="text/css"/>
+		<item href="css/local-white-label.css" id="local-white-label.css" media-type="text/css"/>
+		<item href="css/local.css" id="local.css" media-type="text/css"/>
+		<item href="css/proofreading.css" id="proofreading.css" media-type="text/css"/>
+		<item href="css/se-kobo.css" id="se-kobo.css" media-type="text/css"/>
+		<item href="css/se.css" id="se.css" media-type="text/css"/>
+		<item href="images/cover-image.jpg" id="cover-image.jpg" media-type="image/jpeg"/>
+		<item href="images/image1.jpg" id="image1.jpg" media-type="image/jpeg"/>
+		<item href="images/image2.jpg" id="image2.jpg" media-type="image/jpeg"/>
+		<item href="images/image3.jpg" id="image3.jpg" media-type="image/jpeg"/>
+		<item href="images/image4.jpg" id="image4.jpg" media-type="image/jpeg"/>
+		<item href="images/image5.jpg" id="image5.jpg" media-type="image/jpeg"/>
+		<item href="images/image6.jpg" id="image6.jpg" media-type="image/jpeg"/>
+		<item href="images/image7.jpg" id="image7.jpg" media-type="image/jpeg"/>
+		<item href="images/image8.jpg" id="image8.jpg" media-type="image/jpeg"/>
+		<item href="images/image9.jpg" id="image9.jpg" media-type="image/jpeg"/>
+		<item href="images/image10.jpg" id="image10.jpg" media-type="image/jpeg"/>
+		<item href="images/image11.jpg" id="image11.jpg" media-type="image/jpeg"/>
+		<item href="images/image12.jpg" id="image12.jpg" media-type="image/jpeg"/>
+		<item href="images/image13.jpg" id="image13.jpg" media-type="image/jpeg"/>
+		<item href="images/image14.jpg" id="image14.jpg" media-type="image/jpeg"/>
+		<item href="images/image15.jpg" id="image15.jpg" media-type="image/jpeg"/>
+		<item href="images/image16.jpg" id="image16.jpg" media-type="image/jpeg"/>
+		<item href="images/image17.jpg" id="image17.jpg" media-type="image/jpeg"/>
+		<item href="images/image18.jpg" id="image18.jpg" media-type="image/jpeg"/>
+		<item href="images/image19.jpg" id="image19.jpg" media-type="image/jpeg"/>
+		<item href="images/image20.jpg" id="image20.jpg" media-type="image/jpeg"/>
+		<item href="images/image21.jpg" id="image21.jpg" media-type="image/jpeg"/>
+		<item href="images/image22.jpg" id="image22.jpg" media-type="image/jpeg"/>
+		<item href="images/image23.jpg" id="image23.jpg" media-type="image/jpeg"/>
+		<item href="images/image24.jpg" id="image24.jpg" media-type="image/jpeg"/>
+		<item href="images/image25.jpg" id="image25.jpg" media-type="image/jpeg"/>
+		<item href="images/image26.jpg" id="image26.jpg" media-type="image/jpeg"/>
+		<item href="images/image27.jpg" id="image27.jpg" media-type="image/jpeg"/>
+		<item href="images/image28.jpg" id="image28.jpg" media-type="image/jpeg"/>
+		<item href="images/image29.jpg" id="image29.jpg" media-type="image/jpeg"/>
+		<item href="images/image30.jpg" id="image30.jpg" media-type="image/jpeg"/>
+		<item href="images/image31.jpg" id="image31.jpg" media-type="image/jpeg"/>
+		<item href="images/image32.jpg" id="image32.jpg" media-type="image/jpeg"/>
+		<item href="images/image33.jpg" id="image33.jpg" media-type="image/jpeg"/>
+		<item href="text/appendix-2.xhtml" id="appendix-2.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-ii.xhtml" id="chapter-ii.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-iii.xhtml" id="chapter-iii.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-iv.xhtml" id="chapter-iv.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-ix.xhtml" id="chapter-ix.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-v.xhtml" id="chapter-v.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-vi.xhtml" id="chapter-vi.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-vii.xhtml" id="chapter-vii.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-viii.xhtml" id="chapter-viii.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-x.xhtml" id="chapter-x.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-xi.xhtml" id="chapter-xi.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-xii.xhtml" id="chapter-xii.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-xiii.xhtml" id="chapter-xiii.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-xiv.xhtml" id="chapter-xiv.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-xix.xhtml" id="chapter-xix.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-xv.xhtml" id="chapter-xv.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-xvi.xhtml" id="chapter-xvi.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-xvii.xhtml" id="chapter-xvii.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-xx.xhtml" id="chapter-xx.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-xxi.xhtml" id="chapter-xxi.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-xxii.xhtml" id="chapter-xxii.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/chapter-xxiii.xhtml" id="chapter-xxiii.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/halftitle.xhtml" id="halftitle.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/imprint.xhtml" id="imprint.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/introduction.xhtml" id="introduction.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/permissions.xhtml" id="permissions.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/titlepage.xhtml" id="titlepage.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/loi.xhtml" id="loi.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/uncopyright.xhtml" id="uncopyright.xhtml" media-type="application/xhtml+xml"/>
+		<item href="toc.xhtml" id="toc.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+		<item href="images/logo.svg" id="logo.svg" media-type="image/svg+xml"/>
+		<item href="text/about-the-author.xhtml" id="about-the-author.xhtml" media-type="application/xhtml+xml"/>
+		<item href="images/author-portrait.jpg" id="author-portrait.jpg" media-type="image/jpeg"/>
+		<item href="images/cover.svg" id="cover.svg" media-type="image/svg+xml" properties="cover-image"/>
+			<item href="fonts/SortsMillGoudy-Regular.woff2" id="SortsMillGoudy-Regular.woff2" media-type="font/woff2"/>
+		<item href="fonts/SortsMillGoudy-Italic.woff2" id="SortsMillGoudy-Italic.woff2" media-type="font/woff2"/>
+		<item href="fonts/LeagueSpartan-Bold.woff2" id="LeagueSpartan-Bold.woff2" media-type="font/woff2"/>
+	</manifest>
+	<spine>
+		<itemref idref="titlepage.xhtml"/>
+		<itemref idref="imprint.xhtml"/>
+		<itemref idref="introduction.xhtml"/>
+		<itemref idref="halftitle.xhtml"/>
+		<itemref idref="loi.xhtml"/>
+		<itemref idref="chapter-ii.xhtml"/>
+		<itemref idref="chapter-iii.xhtml"/>
+		<itemref idref="chapter-iv.xhtml"/>
+		<itemref idref="chapter-v.xhtml"/>
+		<itemref idref="chapter-vi.xhtml"/>
+		<itemref idref="chapter-vii.xhtml"/>
+		<itemref idref="chapter-viii.xhtml"/>
+		<itemref idref="chapter-ix.xhtml"/>
+		<itemref idref="chapter-x.xhtml"/>
+		<itemref idref="chapter-xi.xhtml"/>
+		<itemref idref="chapter-xii.xhtml"/>
+		<itemref idref="chapter-xiii.xhtml"/>
+		<itemref idref="chapter-xiv.xhtml"/>
+		<itemref idref="chapter-xv.xhtml"/>
+		<itemref idref="chapter-xvi.xhtml"/>
+		<itemref idref="chapter-xvii.xhtml"/>
+		<itemref idref="chapter-xix.xhtml"/>
+		<itemref idref="chapter-xx.xhtml"/>
+		<itemref idref="chapter-xxi.xhtml"/>
+		<itemref idref="chapter-xxii.xhtml"/>
+		<itemref idref="chapter-xxiii.xhtml"/>
+		<itemref idref="appendix-2.xhtml"/>
+		<itemref idref="permissions.xhtml"/>
+		<itemref idref="uncopyright.xhtml"/>
+		<itemref idref="about-the-author.xhtml"/>
+	</spine>
+</package>

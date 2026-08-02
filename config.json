@@ -1,0 +1,165 @@
+{
+  "pg_id": 46409,
+  "title": "Heidi",
+  "author": "Spyri, Johanna",
+  "slug": "heidi",
+  "language": "en-US",
+  "has_illustrations": true,
+  "illustration_count": 36,
+  "preserve_spelling": true,
+  "original_year": 1880,
+  "gutendex_subjects": [
+    "Orphans -- Fiction",
+    "Grandfathers -- Fiction",
+    "Mountain life -- Switzerland -- Fiction",
+    "Switzerland -- History -- 19th century -- Fiction",
+    "PZ"
+  ],
+  "llm_model": "google/gemini-3.1-flash-lite",
+  "llm_model_strong": "google/gemini-3.1-flash-lite",
+  "llm_batch_size": 5,
+  "proofread_chapters": 2,
+  "spine_order": null,
+  "dc_description": "Heidi is a work of children's fiction by Swiss author Johanna Spyri.",
+  "dc_subject": null,
+  "pg_images": [
+    {
+      "filename": "cover-image.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/cover-image.jpg"
+    },
+    {
+      "filename": "image1.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image1.jpg"
+    },
+    {
+      "filename": "image2.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image2.jpg"
+    },
+    {
+      "filename": "image3.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image3.jpg"
+    },
+    {
+      "filename": "image4.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image4.jpg"
+    },
+    {
+      "filename": "image5.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image5.jpg"
+    },
+    {
+      "filename": "image6.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image6.jpg"
+    },
+    {
+      "filename": "image7.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image7.jpg"
+    },
+    {
+      "filename": "image8.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image8.jpg"
+    },
+    {
+      "filename": "image9.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image9.jpg"
+    },
+    {
+      "filename": "image10.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image10.jpg"
+    },
+    {
+      "filename": "image11.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image11.jpg"
+    },
+    {
+      "filename": "image12.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image12.jpg"
+    },
+    {
+      "filename": "image13.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image13.jpg"
+    },
+    {
+      "filename": "image14.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image14.jpg"
+    },
+    {
+      "filename": "image15.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image15.jpg"
+    },
+    {
+      "filename": "image16.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image16.jpg"
+    },
+    {
+      "filename": "image17.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image17.jpg"
+    },
+    {
+      "filename": "image18.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image18.jpg"
+    },
+    {
+      "filename": "image19.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image19.jpg"
+    },
+    {
+      "filename": "image20.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image20.jpg"
+    },
+    {
+      "filename": "image21.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image21.jpg"
+    },
+    {
+      "filename": "image22.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image22.jpg"
+    },
+    {
+      "filename": "image23.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image23.jpg"
+    },
+    {
+      "filename": "image24.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image24.jpg"
+    },
+    {
+      "filename": "image25.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image25.jpg"
+    },
+    {
+      "filename": "image26.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image26.jpg"
+    },
+    {
+      "filename": "image27.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image27.jpg"
+    },
+    {
+      "filename": "image28.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image28.jpg"
+    },
+    {
+      "filename": "image29.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image29.jpg"
+    },
+    {
+      "filename": "image30.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image30.jpg"
+    },
+    {
+      "filename": "image31.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image31.jpg"
+    },
+    {
+      "filename": "image32.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image32.jpg"
+    },
+    {
+      "filename": "image33.jpg",
+      "url": "https://www.gutenberg.org/cache/epub/46409/images/image33.jpg"
+    }
+  ],
+  "translator": null,
+  "book_type": "novel"
+}
