@@ -185,7 +185,6 @@
 		<itemref idref="imprint.xhtml"/>
 		<itemref idref="introduction.xhtml"/>
 		<itemref idref="halftitle.xhtml"/>
-		<itemref idref="loi.xhtml"/>
 		<itemref idref="chapter-ii.xhtml"/>
 		<itemref idref="chapter-iii.xhtml"/>
 		<itemref idref="chapter-iv.xhtml"/>
@@ -208,8 +207,7 @@
 		<itemref idref="chapter-xxii.xhtml"/>
 		<itemref idref="chapter-xxiii.xhtml"/>
 		<itemref idref="appendix-2.xhtml"/>
-		<itemref idref="permissions.xhtml"/>
-		<itemref idref="uncopyright.xhtml"/>
 		<itemref idref="about-the-author.xhtml"/>
-	</spine>
+		<itemref idref="permissions.xhtml"/>
+</spine>
 </package>
