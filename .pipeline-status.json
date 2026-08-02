@@ -1,9 +1,9 @@
 {
-  "run_number": 2,
-  "last_run": "2026-08-02 09:39:18 UTC",
+  "run_number": 3,
+  "last_run": "2026-08-02 11:14:15 UTC",
   "last_from_step": "build",
   "result": "errors",
-  "error_count": 1,
+  "error_count": 2,
   "warning_count": 0,
   "steps_completed": [
     "Step 9: Metadata",
@@ -11,19 +11,21 @@
     "Step 9.5: Post cleanup",
     "Step 10.9: Final cleanup",
     "Step 11.55: Signature",
+    "Step 11.1b: Rebuild LoI",
     "Step 11.7: Embed fonts",
     "Step 12: Build",
     "Step 12.6: Preview HTML",
-    "Step 13: Build Kindle",
-    "Step 12.5b: Verify"
+    "Step 13: Build Kindle"
   ],
   "steps_failed": [
     "Step 9.1: Boilerplate",
     "Step 11: Lint + fix",
+    "Step 12.5b: Verify",
     "Step 12.5b: Verify"
   ],
   "errors": [
-    "('Step 11: Lint', '┏━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓\\n┃ Code  ┃ Severity      ┃ File               ┃ Message                         ┃\\n┡━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━')"
+    "('Step 11: Lint', '┏━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓\\n┃ Code  ┃ Severity      ┃ File               ┃ Message                         ┃\\n┡━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━')",
+    "('Step 12.5b: Verify', '2 assertion(s) failed')"
   ],
-  "previous_run": "2026-08-02 09:36:34 UTC"
+  "previous_run": "2026-08-02 09:39:18 UTC"
 }
